@@ -1,18 +1,146 @@
 <!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>SpotPark | Otopark ve Park Alanı Yönetim Sistemi</title>
-    <meta name="description" content="SpotPark: Kocaeli genelinde saatlik park, abonelik, online rezervasyon, vale ve elektrikli araç şarj hizmetleri. Anlık boş yer bilgisi." />
-    <script type="module" crossorigin src="./assets/index-BQpNRZIc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DxNLntRR.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpotPark | Otopark ve Park Alanı Yönetim Sistemi</title>
+  <meta name="description" content="SpotPark: Kocaeli genelinde saatlik park, abonelik, online rezervasyon, vale ve elektrikli araç şarj hizmetleri. Anlık boş yer bilgisi.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Ana menü">
+    <a class="logo" href="index.html" aria-label="SpotPark ana sayfa"><span class="logo-mark"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></span><span>Spot<b>Park</b></span></a>
+    <ul class="menu">
+      <li><a href="index.html" aria-current="page">Ana Sayfa</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li><li><div class="dropdown">
+          <button type="button" aria-haspopup="true" aria-expanded="false">Ürünlerimiz<svg class="ico ico-chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="dropdown-panel"><ul data-submenu="urunler"><li><a href="urunlerimiz.html">Tümünü Gör</a></li><li class="dyn"><a href="urun-detay.html?id=saatlik-park">Saatlik Park</a></li><li class="dyn"><a href="urun-detay.html?id=abonelik">Aylık Abonelik</a></li><li class="dyn"><a href="urun-detay.html?id=rezervasyon">Online Rezervasyon</a></li><li class="dyn"><a href="urun-detay.html?id=vale">Vale Hizmeti</a></li><li class="dyn"><a href="urun-detay.html?id=ev-sarj">Elektrikli Araç Şarjı</a></li></ul></div></div></li><li><div class="dropdown">
+          <button type="button" aria-haspopup="true" aria-expanded="false">Birimlerimiz<svg class="ico ico-chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="dropdown-panel"><ul data-submenu="birimler"><li><a href="birimlerimiz.html">Tümünü Gör</a></li><li class="dyn"><a href="birim-detay.html?id=merkez-katli-otopark">Merkez Katlı Otopark</a></li><li class="dyn"><a href="birim-detay.html?id=sahil-acik-otopark">Sahil Açık Otopark</a></li><li class="dyn"><a href="birim-detay.html?id=hastane-otoparki">Hastane Otoparkı</a></li><li class="dyn"><a href="birim-detay.html?id=avm-otoparki">AVM Otoparkı</a></li></ul></div></div></li><li><a href="duyurular.html">Duyurular</a></li><li><a href="rakamlarla.html">Rakamlarla SpotPark</a></li><li><a href="iletisim.html">İletişim</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary cta-find" href="bos-yer-bul.html"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Boş Yer Bul</a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobil-menu"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg><span class="sr-only">Menüyü aç/kapat</span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobil-menu">
+    <ul>
+      <li><a href="index.html" aria-current="page">Ana Sayfa</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li><li><button type="button" class="m-sub-toggle" aria-expanded="false">Ürünlerimiz<svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="m-sub" hidden data-submenu="urunler"><li><a href="urunlerimiz.html">Tümünü Gör</a></li><li class="dyn"><a href="urun-detay.html?id=saatlik-park">Saatlik Park</a></li><li class="dyn"><a href="urun-detay.html?id=abonelik">Aylık Abonelik</a></li><li class="dyn"><a href="urun-detay.html?id=rezervasyon">Online Rezervasyon</a></li><li class="dyn"><a href="urun-detay.html?id=vale">Vale Hizmeti</a></li><li class="dyn"><a href="urun-detay.html?id=ev-sarj">Elektrikli Araç Şarjı</a></li></ul></li><li><button type="button" class="m-sub-toggle" aria-expanded="false">Birimlerimiz<svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="m-sub" hidden data-submenu="birimler"><li><a href="birimlerimiz.html">Tümünü Gör</a></li><li class="dyn"><a href="birim-detay.html?id=merkez-katli-otopark">Merkez Katlı Otopark</a></li><li class="dyn"><a href="birim-detay.html?id=sahil-acik-otopark">Sahil Açık Otopark</a></li><li class="dyn"><a href="birim-detay.html?id=hastane-otoparki">Hastane Otoparkı</a></li><li class="dyn"><a href="birim-detay.html?id=avm-otoparki">AVM Otoparkı</a></li></ul></li><li><a href="duyurular.html">Duyurular</a></li><li><a href="rakamlarla.html">Rakamlarla SpotPark</a></li><li><a href="iletisim.html">İletişim</a></li>
+      <li><a class="btn btn-primary" href="bos-yer-bul.html"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Boş Yer Bul</a></li>
+    </ul>
+  </div>
+</header>
+<main id="icerik">
+
+<section class="slider" id="slider" aria-roledescription="carousel" aria-label="Öne çıkan hizmetler">
+  <div class="slides"></div>
+  <div class="slider-controls container">
+    <button type="button" class="slider-btn" id="slider-prev" aria-label="Önceki slayt"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <button type="button" class="slider-btn" id="slider-next" aria-label="Sonraki slayt"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    <button type="button" class="slider-btn" id="slider-pause" aria-label="Duraklat"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="4" height="16" x="6" y="4"/><rect width="4" height="16" x="14" y="4"/></svg></button>
+    <div class="dots"></div>
+  </div>
+</section>
+
+<section class="container live-strip" aria-label="Anlık doluluk">
+  <div class="panel">
+    <div>
+      <p class="small strong c-primary">Şu anda</p>
+      <p class="big" id="doluluk-ozet">Otoparklarımızdaki boş alanlar yükleniyor…</p>
+      <p class="muted">Doluluk bilgisi otopark yönetim sisteminden anlık olarak alınır.</p>
+    </div>
+    <a class="btn btn-dark btn-lg" href="bos-yer-bul.html"><svg class="ico c-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Boş Yer Bul</a>
+  </div>
+</section>
+
+<section class="container section" aria-labelledby="urun-baslik">
+  <div class="space-between mb-lg">
+    <div><p class="eyebrow">Ne sunuyoruz?</p><h2 class="h-section" id="urun-baslik">Ürünlerimiz (Park Hizmetleri)</h2></div>
+    <a class="link" href="urunlerimiz.html">Tüm ürünlerimiz <svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+  <div class="grid-3" id="ana-urunler"></div>
+</section>
+
+<section class="container section" aria-labelledby="duyuru-baslik">
+  <div class="golden">
+    <div>
+      <p class="eyebrow">Güncel</p>
+      <h2 class="h-section mb-lg" id="duyuru-baslik">Duyurular, Fırsatlar ve Kampanyalar</h2>
+      <ul class="ann-list" id="ana-duyurular"></ul>
+      <a class="btn btn-outline mt-lg" href="duyurular.html">Daha Fazla <svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <aside class="panel-dark why">
+      <h3 class="h-section" style="font-size:1.5rem">Neden SpotPark?</h3>
+      <ul class="mt-lg">
+        <li><span class="ico-box"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="strong">7/24 Güvenlik</p><p class="small">Kamera, aydınlatma ve güvenlik görevlisi.</p></div></li>
+        <li><span class="ico-box"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span><div><p class="strong">Biletsiz Giriş</p><p class="small">Plaka tanıma ve QR ile temassız ödeme.</p></div></li>
+        <li><span class="ico-box"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span><div><p class="strong">EV Şarj</p><p class="small">24 elektrikli araç şarj noktası.</p></div></li>
+        <li><span class="ico-box"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><div><p class="strong">Adil Ücret</p><p class="small">İlk 15 dakika ücretsiz, dakika bazlı ücret.</p></div></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="container section" aria-labelledby="birim-baslik">
+  <h2 class="h-section mb-lg" id="birim-baslik">Birimlerimiz (Otoparklarımız)</h2>
+  <div class="grid-4" id="ana-birimler"></div>
+</section>
+</main>
+<footer class="site-footer" aria-labelledby="footer-baslik">
+  <h2 id="footer-baslik" class="sr-only">Site alt bilgisi</h2>
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo-mark"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></span><span>SpotPark</span></a>
+      <p class="small" data-p="shortIntro">SpotPark; Kocaeli'deki 4 otoparkta saatlik park, abonelik, rezervasyon, vale ve elektrikli araç şarj hizmeti sunar.</p>
+      <div class="socials">
+        <a data-social="instagram" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+        <a data-social="x" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+        <a data-social="linkedin" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a data-social="youtube" href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3>Kurumsal</h3>
+      <ul class="links small">
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+        <li><a href="duyurular.html">Duyurular</a></li>
+        <li><a href="rakamlarla.html">Rakamlarla SpotPark</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Ürünlerimiz</h3>
+      <ul class="links small" id="footer-urunler"><li><a href="urun-detay.html?id=saatlik-park">Saatlik Park</a></li><li><a href="urun-detay.html?id=abonelik">Aylık Abonelik</a></li><li><a href="urun-detay.html?id=rezervasyon">Online Rezervasyon</a></li><li><a href="urun-detay.html?id=vale">Vale Hizmeti</a></li><li><a href="urun-detay.html?id=ev-sarj">Elektrikli Araç Şarjı</a></li></ul>
+    </div>
+    <div>
+      <h3>İletişim</h3>
+      <ul class="contact small">
+        <li><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-p="address">Kozluk Mah. Cumhuriyet Cad. No:12, 41100 İzmit / Kocaeli</span></li>
+        <li><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a data-p="phone" href="tel:+902620000000">+90 262 000 00 00</a></li>
+        <li><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a data-p="email" href="mailto:info@spotpark.example">info@spotpark.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© <span data-year>2026</span> <span data-p="companyName">SpotPark Otopark Yönetimi</span>. Tüm hakları saklıdır.</p>
+      <p>Web tasarım: <span data-p="designer">İrem Ceran - Kocaeli Üniversitesi Bilişim Sistemleri Mühendisliği</span></p>
+      <a href="admin/giris.html"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Yönetim Paneli</a>
+    </div>
+  </div>
+</footer>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+
+<script src="js/site.js"></script>
+</body>
 </html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr" data-base="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Giriş | SpotPark Yönetim</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin" data-screen="login">
+<main class="login-page">
+  <form class="login-card" id="giris-formu" novalidate>
+    <div class="row-gap"><span class="logo-mark"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg></span><div><h1 style="font-size:1.15rem">SpotPark</h1><p class="muted small">Yönetim Paneli</p></div></div>
+    <div class="form-stack">
+      <div><label class="lbl" for="user">Kullanıcı adı</label><input class="input" id="user" autocomplete="username" required></div>
+      <div><label class="lbl" for="pass">Şifre</label><input class="input" id="pass" type="password" autocomplete="current-password" required></div>
+      <p class="err" id="giris-hata" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit"><svg class="ico " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Giriş Yap</button>
+    </div>
+    <p class="muted small center mt">Demo hesabı: admin / spotpark2026</p>
+    <p class="center mt"><a class="link small" href="../index.html">Siteye dön</a></p>
+  </form>
+</main>
+<script src="../js/icons.js"></script>
+<script src="../js/data.js"></script>
+<script src="../js/common.js"></script>
+
+<script src="../js/admin.js"></script>
+</body>
+</html>
