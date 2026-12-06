@@ -5,7 +5,39 @@ TBL303 Web Tasarımı dersi projesi · İrem Ceran (241307053) · Kocaeli Ünive
 - **Canlı site:** https://remcern.github.io/spotpark/
 - **Temel alınan şablon:** [rico2035/Spot](https://github.com/rico2035/Spot) (MIT lisansı)
 
-Site, Spot şablonunun tasarımı (renk paleti, Cairo fontu, Lucide ikonları, kart/form stilleri, kenar menülü yönetim paneli, Chart.js grafikleri) korunarak **saf HTML5, CSS3 ve JavaScript** ile yazılmıştır. Derleme adımı ve sunucu tarafı kod yoktur.
+Site, Spot şablonunun tasarımı (renk paleti, Cairo fontu, Lucide ikonları, kart/form stilleri, kenar menülü yönetim paneli, Chart.js grafikleri) temel alınarak **HTML5, CSS3 ve JavaScript** ile geliştirilmiştir. Derleme adımı ve sunucu tarafı kod yoktur.
+
+## Ekran görüntüleri
+
+### Ana sayfa (masaüstü ve mobil)
+![Ana sayfa (masaüstü ve mobil)](ekran-goruntuleri/01-ana-sayfa.png)
+
+### Alt menü ve mobil menü
+![Alt menü ve mobil menü](ekran-goruntuleri/02-menu-ve-mobil-menu.png)
+
+### Ürünlerimiz ve ürün detay
+![Ürünlerimiz ve ürün detay](ekran-goruntuleri/03-urunler-ve-urun-detay.png)
+
+### Birimlerimiz ve birim detay
+![Birimlerimiz ve birim detay](ekran-goruntuleri/04-birimler-ve-birim-detay.png)
+
+### Duyurular ve iletişim formu
+![Duyurular ve iletişim formu](ekran-goruntuleri/05-duyurular-ve-iletisim-formu.png)
+
+### Rakamlarla SpotPark (Chart.js)
+![Rakamlarla SpotPark (Chart.js)](ekran-goruntuleri/06-rakamlarla-spotpark.png)
+
+### Boş Yer Bul: doluluk, ücret hesaplayıcı, plaka sorgusu
+![Boş Yer Bul: doluluk, ücret hesaplayıcı, plaka sorgusu](ekran-goruntuleri/07-bos-yer-bul.png)
+
+### Yönetim paneli: duyuru ekleme
+![Yönetim paneli: duyuru ekleme](ekran-goruntuleri/08-admin-duyuru-ekleme.png)
+
+### Yönetim paneli ekranları
+![Yönetim paneli ekranları](ekran-goruntuleri/09-admin-panel-ekranlari.png)
+
+### Mobil görünüm
+![Mobil görünüm](ekran-goruntuleri/10-mobil-gorunum.png)
 
 ## Çalıştırma
 - Herhangi bir web sunucusuna `docs/` klasörünün içeriğini kopyalayın, **veya**

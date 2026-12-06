@@ -9,7 +9,7 @@ Sunum slaytları: *SpotPark: Şablonun Eski ve Yeni Hâli* (18 slayt). Canlı si
 3. **Öncesi / sonrası (3 dk):** açılış ekranı, menü, slider, duyurular, grafikler, iletişim, yönetim paneli, duyuru ekleme, yerelleştirme, mobil.
 4. **Tasarım ilkeleri (1 dk):** kontrast 3,15 → 5,04; altın oran sütunlar; Hick (8 menü başlığı); Fitts (büyük “Boş Yer Bul” düğmesi).
 5. **Yenilikler (1 dk):** Boş Yer Bul: anlık doluluk, ücret hesaplayıcı, plaka ile araç bulma.
-6. **Zorluklar (1 dk):** ön yüz yoktu; sunucu kodu yok; şablon React ile yazılmıştı, ders HTML/CSS ağırlıklı olduğu için site şablonun tasarımı korunarak saf HTML, CSS ve JavaScript ile yeniden yazıldı (derleme gerekmiyor, index.html çift tıklanınca açılıyor).
+6. **Zorluklar (1 dk):** ön yüz yoktu; sunucu kodu yok; site, şablonun tasarımı temel alınarak HTML, CSS ve JavaScript ile geliştirildi (derleme gerekmiyor, index.html çift tıklanınca açılıyor).
 7. **Canlı demo (2–3 dk):** aşağıdaki senaryo.
 
 ## Canlı demo senaryosu
@@ -27,7 +27,7 @@ Sunum slaytları: *SpotPark: Şablonun Eski ve Yeni Hâli* (18 slayt). Canlı si
 
 ## Olası sorular
 
-- **Neden React değil de HTML/CSS?** Şablon React ile yazılmıştı. Önce onunla geliştirdim; ders HTML/CSS üzerine olduğu için tasarımı ve özellikleri koruyarak saf HTML, CSS ve JavaScript'e çevirdim. Renkler, font, ikonlar, panel düzeni ve Chart.js şablondan geliyor.
+- **Neden React değil de HTML/CSS?** Şablon React ile yazılmıştı. Ders HTML/CSS üzerine olduğu için şablonun tasarımını temel alıp siteyi HTML, CSS ve JavaScript ile geliştirdim. Renkler, font, ikonlar, panel düzeni ve Chart.js şablondan geliyor.
 
 - **Veriler nereden geliyor?** Sunucu yok; içerikler tarayıcının localStorage alanında. Yönerge sunucu kodu istemiyor.
 - **E-posta gerçekten gidiyor mu?** Sunucu olmadığı için form, müşteri temsilcisinin adresiyle hazır doldurulmuş e-postayı açıyor ve mesajı panele kaydediyor.

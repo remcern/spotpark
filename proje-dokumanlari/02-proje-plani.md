@@ -9,7 +9,7 @@ Kocaeli’de dört otopark işleten kurgusal **SpotPark** firması için, hazır
 |---|---|---|
 | 1 | Konu seçimi ve ön araştırma | Rakip siteler ve kullanıcı beklentileri ([03](03-sektor-arastirmasi.md)) |
 | 2 | Şablon seçimi ve Excel kaydı | Spot – Parking Management System (MIT) |
-| 3 | Şablonun incelenmesi | Eksik: ziyaretçi ön yüzü yok; derleme 94 TypeScript hatası veriyor |
+| 3 | Şablonun incelenmesi | Eksik: ziyaretçi ön yüzü yok |
 | 4 | Bilgi mimarisi | Sayfa haritası ve menü yapısı (aşağıda) |
 | 5 | Veri katmanı | `js/data.js` (localStorage) |
 | 6 | Ön yüz geliştirme | 11 sayfa, ortak header/footer |
@@ -50,7 +50,7 @@ admin/ (Yönetim Paneli)
 
 | Karar | Gerekçe |
 |---|---|
-| Önce React + TypeScript (şablondan), son sürümde saf HTML5 + CSS3 + JavaScript | Şablonun renk ve bileşen sistemini koruyup derlemesiz, her sunucuda açılan bir site elde etmek |
+| Şablonun tasarımı temel alınarak HTML5 + CSS3 + JavaScript | Şablonun renk ve bileşen sistemini koruyup derlemesiz, her sunucuda açılan bir site elde etmek |
 | Ayrı HTML sayfaları ve göreli yollar | Her sunucuda ve alt klasörde (GitHub Pages) çalışmak; dosya çift tıklanınca da açılmak |
 | localStorage ile içerik yönetimi | Yönerge sunucu tarafı kod istemiyor |
 | 1,5 MB ek dosya sınırı | Tarayıcı depolama kotasını aşmamak |

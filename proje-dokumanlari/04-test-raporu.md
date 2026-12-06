@@ -1,6 +1,6 @@
 # 4. Test Raporu
 
-**Ortam:** Google Chrome (headless), Playwright otomasyonu, `vite preview` ile servis edilen üretim derlemesi.
+**Ortam:** Google Chrome (headless), Playwright otomasyonu, Python `http.server` ile servis edilen site ve dosya olarak (file://) açılış.
 **Tarih:** 6 Aralık 2026
 
 ## Responsive testler
@@ -37,9 +37,9 @@
 | Metin kontrastı (#1B1B1B / beyaz) | 17,22 : 1 ✅ |
 | Görsel alt metinleri, form etiketleri, ARIA | Eklendi ✅ |
 
-## Derleme
-- HTML/CSS sürümü: 40 maddelik Playwright testi geçti (11 ziyaretçi sayfası, 15 yönetim ekranı, 390/768/1440 px, file:// ile açılış).
-- Şablondan gelen 94 TypeScript hatasının çoğu eksik `@/` yol tanımından kaynaklanıyordu; düzeltildi. Kalan 17 uyarı şablonun orijinal dosyalarındaki kullanılmayan değişkenlerdir ve derlemeyi etkilemez.
+## Otomatik test
+- 40 maddelik Playwright testi geçti (11 ziyaretçi sayfası, 15 yönetim ekranı, 390/768/1440 px, file:// ile açılış).
+- İletişim formundaki başarı mesajının hatalı gönderimde de görünmesi düzeltildi (`[hidden]` kuralı).
 
 ## Bilinen sınırlamalar
 - İçerikler tarayıcıda (localStorage) saklanır; başka cihazda görünmez.
